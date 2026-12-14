@@ -5,7 +5,6 @@ I'm an **AI Research Scientist** working at the intersection of **computer visio
 - 🔬 Currently developing deep learning models for **computer vision**, including fingerprint recognition, feature representation learning, and instance segmentation.
 - 🧬 Previously worked on **generative AI for medical imaging**, including synthetic data generation and evaluating its impact on downstream model performance.
 - ⚙️ Experienced in end-to-end ML research: experimental design, model development, systematic evaluation, optimization, and deployment.
-- 💻 Building ML systems with **Python, PyTorch, C++, and ONNX**, with interests in model compression, knowledge distillation, and efficient inference.
 - 🧠 Interested in **foundation models, generative models, representation learning, and scalable AI systems**.
 
 With a background in **Robotics and Biomedical Engineering**, I enjoy translating research ideas into practical machine learning solutions.
